@@ -1,0 +1,50 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset files
+data/raw/*
+data/processed/*
+data/splits/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+
+# Model checkpoints and weights
+outputs/checkpoints/*
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Generated outputs
+outputs/summaries/*
+outputs/metrics/*
+outputs/logs/*
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

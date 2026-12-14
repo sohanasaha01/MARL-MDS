@@ -1,0 +1,36 @@
+
+project:
+  name: MARL-MDS
+  full_name: Multi-Agent Reinforcement Learning for Multi-Document Summarization
+  version: 0.1.0
+  description: >
+    A multi-agent reinforcement learning framework
+    for evidence-grounded multi-document news summarization.
+
+environment:
+  development: VS Code
+  training: Google Colab
+  device: auto
+
+dataset:
+  name: NewsSumm
+  download_status: pending
+  raw_directory: data/raw
+  processed_directory: data/processed
+  splits_directory: data/splits
+
+agents:
+  - Hamilton_Packing_Agent
+  - Cross_Document_Aggregation_Agent
+  - Faithful_Generator_Agent
+
+training:
+  stage: dataset_audit
+  supervised_fine_tuning: pending
+  reinforcement_learning: pending
+
+outputs:
+  checkpoints: outputs/checkpoints
+  summaries: outputs/summaries
+  metrics: outputs/metrics
+  logs: outputs/logs
