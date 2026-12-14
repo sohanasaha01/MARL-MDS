@@ -1,8 +1,8 @@
 
-numpy //numerical calculation
-pandas //Dataset inspection and preprocessing
-pyarrow //Reading and writing Parquet files
-scikit-learn //Data splitting and machine learning utilities
-PyYAML //Reading configuration files
-tqdm //Progress bars
-pytest //Automated testing
+numpy
+pandas
+pyarrow
+scikit-learn
+PyYAML
+tqdm
+pytest
